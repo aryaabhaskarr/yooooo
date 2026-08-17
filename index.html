@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Official Appreciation Page</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f5efe6;
+    text-align:center;
+    padding:50px;
+    color:#3d2c1e;
+}
+
+.card{
+    background:white;
+    max-width:700px;
+    margin:auto;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+h1{
+    color:#6f4e37;
+}
+
+.coffee{
+    font-size:80px;
+}
+
+button{
+    background:#6f4e37;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+.fact{
+    margin-top:20px;
+    font-size:18px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="coffee">☕</div>
+
+<h1>Class Support System v1.0</h1>
+
+<p>
+Thank you for:
+<br><br>
+✓ Solving doubts before professors reply
+<br>
+✓ Explaining assignments for the 57th time
+<br>
+✓ Sending notes
+<br>
+✓ Being the unofficial help desk
+<br>
+✓ Consuming enough coffee to power the entire campus
+</p>
+
+<button onclick="generateFact()">
+Generate Random Fact
+</button>
+
+<div class="fact" id="fact"></div>
+
+</div>
+
+<script>
+
+const facts = [
+"Estimated blood composition: 78% coffee.",
+"Has answered more student queries than the administration.",
+"Can detect assignment deadlines from 3 km away.",
+"Probably knows the syllabus better than the professor.",
+"Runs on caffeine and goodwill.",
+"Class survival rate increases by 85% when present.",
+"Has prevented at least 47 academic crises.",
+"Would be a national resource during exam season."
+];
+
+function generateFact(){
+    document.getElementById("fact").innerHTML =
+    facts[Math.floor(Math.random()*facts.length)];
+}
+
+</script>
+
+</body>
+</html>
